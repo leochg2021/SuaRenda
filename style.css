@@ -1,0 +1,307 @@
+/* ======================================= */
+/* CSS: ESTILIZAÇÃO DE ALTA CONVERSÃO (V2) */
+/* ======================================= */
+
+:root {
+    /* Cores da Marca */
+    --cor-fundo: #000000;
+    --cor-texto-claro: #ffffff;
+    --cor-promessa: #44e912; /* Laranja da logo */
+    --cor-destaque: #e6cf05; /* Verde Limão da logo para botões */
+    --cor-secundaria: #ff7f50; /* Laranja Coral para contraste e 3D */
+    --cor-garantia: #ffd700; /* Dourado */
+}
+
+/* Estilos Globais e Tipografia */
+body {
+    font-family: 'roboto', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto-claro);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: var(--cor-texto-claro);
+    text-transform: uppercase;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+/* Estrutura */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header (Apenas Logo) */
+.header {
+    background-color: #111111;
+    padding: 15px 0;
+    border-bottom: 3px solid var(--cor-promessa);
+}
+
+.logo-pequena {
+    max-width: 150px;
+}
+
+/* Promessa Principal */
+.promessa-principal {
+    background-color: var(--cor-destaque);
+    color: var(--cor-fundo);
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 5px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.promessa-principal strong {
+    color: var(--cor-fundo);
+    font-size: 1.1em;
+}
+
+/* Vídeo Container */
+.video-container {
+    margin: 30px 0;
+    box-shadow: 0 0 15px rgba(255, 140, 0, 0.5); /* Sombra laranja */
+}
+
+/* Botão de Conversão (CTA) - Estilo Laranja de Destaque */
+.btn-cta {
+    background-color: var(--cor-promessa);
+    color: var(--cor-fundo);
+    padding: 5px;
+    font-size: 1.8em;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 8px 0 var(--cor-secundaria); /* Efeito 3D */
+    transition: all 0.3s ease;
+    display: block; /* Ocupa a largura total na seção CTA */
+    width: 80%;
+    margin: 50px auto 50px;
+}
+
+.btn-cta:hover {
+    box-shadow: 0 4px 0 var(--cor-secundaria);
+    transform: translateY(4px);
+}
+
+.preco-oferta strong {
+    color: var(--cor-destaque);
+    font-size: 1.5em;
+}
+
+/* Timer de Escassez */
+.timer-box {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-fundo);
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    width: 90%;
+    margin: 20px auto 0;
+}
+
+.timer-box #timer {
+    font-size: 1.5em;
+    color: var(--cor-fundo);
+}
+
+/* Seções de Conteúdo */
+.secao-titulo h2 {
+    font-size: 2em;
+    color: var(--cor-promessa);
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--cor-destaque);
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+/* Benefícios (Ícones imaginários - usar CSS para ícone) */
+.beneficios-lista {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: left;
+}
+
+.beneficios-lista li {
+    width: 48%;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #1a1a1a;
+    border-radius: 5px;
+    position: relative;
+    padding-left: 45px;
+}
+/* Simulação de Ícone com CSS */
+.beneficios-lista li::before {
+    content: "✔️"; 
+    color: var(--cor-destaque);
+    font-size: 1.2em;
+    position: absolute;
+    left: 15px;
+}
+
+/* Módulos (Grid) */
+.modulos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.modulo-item {
+    background-color: #111111;
+    padding: 20px;
+    border-radius: 8px;
+    border-top: 3px solid var(--cor-destaque);
+    text-align: left;
+}
+
+.modulo-item h3 {
+    color: var(--cor-texto-claro);
+    border-bottom: 1px dashed var(--cor-promessa);
+    padding-bottom: 5px;
+}
+
+/* Bônus */
+.bonus-box {
+    background-color: #1a1a1a;
+    padding: 30px;
+    margin: 30px 0;
+    border: 3px solid var(--cor-secundaria);
+    border-radius: 10px;
+    text-align: center;
+}
+.bonus-box h3 {
+    color: var(--cor-destaque);
+}
+.valor-corte {
+    text-decoration: line-through;
+    color: #ff4500;
+    font-size: 1.1em;
+}
+.valor-gratis {
+    color: var(--cor-promessa);
+    font-size: 1.3em;
+    font-weight: bold;
+}
+.valor-total-cortado {
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+.valor-corte-grande {
+    text-decoration: line-through;
+    color: #ff4500;
+    font-size: 1.5em;
+}
+
+/* Garantia */
+.garantia-box {
+    background-color: #0d0d0d;
+    padding: 30px;
+    margin: 40px 0;
+    border: 5px solid var(--cor-garantia);
+    border-radius: 10px;
+}
+.garantia-box p {
+    color: var(--cor-garantia);
+    font-weight: bold;
+}
+
+/* Prova Social */
+.depoimento {
+    background-color: #111111;
+    border-left: 5px solid var(--cor-promessa);
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: left;
+    font-style: italic;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.depoimento footer {
+    margin-top: 10px;
+    font-style: normal;
+    font-weight: bold;
+    color: var(--cor-destaque);
+}
+
+/* CTA Final - Botão Verde (Diferente dos outros) */
+.btn-cta-final {
+    background-color: var(--cor-destaque); /* Verde */
+    color: var(--cor-fundo);
+    padding: 20px 50px;
+    font-size: 2em;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 10px 0 #1e7a1e; /* Sombra Verde Escuro */
+    transition: all 0.3s ease;
+    display: block;
+    width: 90%;
+    margin: 30px auto 10px;
+}
+.btn-cta-final:hover {
+    box-shadow: 0 5px 0 #1e7a1e;
+    transform: translateY(5px);
+}
+.preco-final {
+    font-size: 1.5em;
+    color: var(--cor-garantia);
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    margin-top: 50px;
+    padding: 20px;
+    border-top: 1px solid #333333;
+    font-size: 0.8em;
+    color: #888888;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8em;
+    }
+    .secao-titulo h2 {
+        font-size: 1.5em;
+    }
+    .beneficios-lista li {
+        width: 100%;
+        padding-left: 20px; /* Ajusta padding */
+    }
+    .beneficios-lista li::before {
+        left: 0;
+    }
+    .btn-cta, .btn-cta-final {
+        font-size: 1.5em;
+        width: 100%;
+    }
+}
